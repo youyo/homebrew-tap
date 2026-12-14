@@ -5,21 +5,21 @@
 class Logvalet < Formula
   desc "LLM-first Backlog CLI with digest-oriented output"
   homepage "https://github.com/youyo/logvalet"
-  version "0.41.0"
+  version "0.41.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/youyo/logvalet/releases/download/v0.41.0/logvalet_0.41.0_Darwin_x86_64.tar.gz"
-      sha256 "2589407952951d5a8518b7029da0da9ef2b90fc344adc0372c98d82fb538105d"
+      url "https://github.com/youyo/logvalet/releases/download/v0.41.1/logvalet_0.41.1_Darwin_x86_64.tar.gz"
+      sha256 "dc97f1276469dfa343608e301f17aa92ae45b3f86d5bdefd2ffdb5bc2756f3fa"
 
       define_method(:install) do
         bin.install "logvalet"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/youyo/logvalet/releases/download/v0.41.0/logvalet_0.41.0_Darwin_arm64.tar.gz"
-      sha256 "1b15a61905f0a9975906471a3ca4b4b055a982af25cfdafacd163256203ad8c7"
+      url "https://github.com/youyo/logvalet/releases/download/v0.41.1/logvalet_0.41.1_Darwin_arm64.tar.gz"
+      sha256 "58558b0fa1cb2e5ab55a8779f6e3f781d282af2a1da03bf755ac1b0c0b22b0d9"
 
       define_method(:install) do
         bin.install "logvalet"
@@ -29,15 +29,15 @@ class Logvalet < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/youyo/logvalet/releases/download/v0.41.0/logvalet_0.41.0_Linux_x86_64.tar.gz"
-      sha256 "e40a5eea8f0e7a02d5bcb9fb23dcba2bf65743479c4f6eb5c35a670477efd21b"
+      url "https://github.com/youyo/logvalet/releases/download/v0.41.1/logvalet_0.41.1_Linux_x86_64.tar.gz"
+      sha256 "51b712d53ce27452312e5c49b48bdf3b9258ad1c0ab84fbfeb8aa98bb49f3130"
       define_method(:install) do
         bin.install "logvalet"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/youyo/logvalet/releases/download/v0.41.0/logvalet_0.41.0_Linux_arm64.tar.gz"
-      sha256 "a8d07c720223edb8e5b76d1674508b818ff8d66e8acce1c18851adf3fc04d329"
+      url "https://github.com/youyo/logvalet/releases/download/v0.41.1/logvalet_0.41.1_Linux_arm64.tar.gz"
+      sha256 "8345c967d8a48a3d2a785eae0c51e01cd321e50c4acf0d186d2944a5580f9c68"
       define_method(:install) do
         bin.install "logvalet"
       end
